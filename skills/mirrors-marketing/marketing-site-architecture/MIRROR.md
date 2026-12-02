@@ -5,6 +5,6 @@ Published skill: marketing-site-architecture
 Source: https://github.com/coreyhaines31/marketingskills.git
 Source path: skills/site-architecture
 Branch: main
-Commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
+Commit: 68882ca594fc09dccb6385118df4b06ded66a26e
 
 This skill is vendored from upstream with a `marketing-` prefix to avoid global skill-name collisions. The mirrored frontmatter name and references to sibling skill paths are adapted to the published names; upstream scripts, assets, instructions, licensing, and workflow logic otherwise remain upstream material.
