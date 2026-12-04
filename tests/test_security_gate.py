@@ -19,7 +19,7 @@ def run_report(monkeypatch, root, skills, capsys, *, count=None, invalid_json=Fa
         "schema_version": 1,
         "report_type": "skill_root_scan",
         "root": {"path": str(root), "skill_count": len(skills) if count is None else count},
-        "verdict": "blocked_malicious",
+        "verdict": skills[0][1],
         "summary": {"blocking_skill_count": len(skills), "review_skill_count": 0},
         "skills": [{"path": str(root / path), "verdict": verdict} for path, verdict in skills],
     }
@@ -39,17 +39,21 @@ def run_report(monkeypatch, root, skills, capsys, *, count=None, invalid_json=Fa
     return status, capsys.readouterr().out
 
 
+@pytest.mark.parametrize("verdict", ["blocked_malicious", "quarantine"])
 @pytest.mark.parametrize("subdir", ["engineering", "mirrors-fixture"])
-def test_only_owned_malicious_verdict_fails_the_gate(tmp_path, monkeypatch, capsys, subdir):
+def test_only_owned_blocking_verdict_fails_the_gate(tmp_path, monkeypatch, capsys, subdir, verdict):
     skill = f"{subdir}/sample"
-    status, summary = run_report(monkeypatch, tmp_path, [(skill, "blocked_malicious")], capsys)
+    status, summary = run_report(monkeypatch, tmp_path, [(skill, verdict)], capsys)
+    assert f"Verdict: {verdict}" in summary
     assert "Blocking signals: 1" in summary
     if subdir == "engineering":
         assert status == 1
-        assert f"::error::{skill} is blocked_malicious" in summary
+        assert "Owned skills blocked: 1" in summary
+        assert f"::error::{skill} is {verdict}." in summary
     else:
         assert status == 0
         assert "Owned skills blocked: 0" in summary
+        assert "::error::" not in summary
 
 
 @pytest.mark.parametrize("root_exists", [True, False])
