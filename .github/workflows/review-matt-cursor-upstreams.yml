@@ -190,6 +190,10 @@ jobs:
 
             candidate_head="$(git rev-parse HEAD)"
             gh api --method POST \
+              "repos/${GITHUB_REPOSITORY}/actions/workflows/skill-stack-ci.yml/dispatches" \
+              -f ref=main \
+              -f "inputs[target_sha]=$candidate_head"
+            gh api --method POST \
               "repos/${GITHUB_REPOSITORY}/actions/workflows/codex-review-gate.yml/dispatches" \
               -f ref=main \
               -f "inputs[pr_number]=$number" \

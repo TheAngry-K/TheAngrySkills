@@ -651,8 +651,10 @@ def test_scheduled_workflow_is_review_only_and_scoped_to_two_batches():
     assert selection < workflow.index("branch_exists=false") < first_switch
     first_pr_write = min(workflow.index("gh pr edit"), workflow.index("gh pr create"))
     assert first_push < first_pr_write
-    assert workflow.count("--method POST") == 1
-    assert "actions/workflows/codex-review-gate.yml/dispatches" in workflow
+    assert workflow.count("--method POST") == 2
+    ci_dispatch = workflow.index("actions/workflows/skill-stack-ci.yml/dispatches")
+    assert first_pr_write < ci_dispatch < workflow.index("actions/workflows/codex-review-gate.yml/dispatches")
+    assert 'inputs[target_sha]=$candidate_head' in workflow
     assert "issues/$number/comments" not in workflow
     assert "normalize-comments" not in workflow
     assert "render-codex-request-json" not in workflow
@@ -1682,7 +1684,7 @@ elif args[:2]==['pr','edit']:
     number=int(args[2]); pr=next(p for p in prs if p['number']==number); pr['body']=Path(args[args.index('--body-file')+1]).read_text(); path.write_text(json.dumps(prs))
 elif args[0]=='api' and '--method' in args:
     assert args[args.index('--method')+1]=='POST'
-    assert any('actions/workflows/codex-review-gate.yml/dispatches' in a for a in args)
+    assert any(a.endswith(('actions/workflows/codex-review-gate.yml/dispatches', 'actions/workflows/skill-stack-ci.yml/dispatches')) for a in args)
 else:
     raise SystemExit('unexpected fake gh command '+repr(args))
 ''')

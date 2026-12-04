@@ -6,6 +6,7 @@ on:
     - cron: "37 5 * * *"
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
 
@@ -99,5 +100,10 @@ jobs:
               --body "Automated refresh of accepted mirror families. Mirrors retain deterministic prefixes and path rewrites. Validation runs before automatic merge.")"
             pr_number="${pr_url##*/}"
           fi
+
+          gh api --method POST \
+            "repos/${GITHUB_REPOSITORY}/actions/workflows/skill-stack-ci.yml/dispatches" \
+            -f ref=main \
+            -f "inputs[target_sha]=$(git rev-parse HEAD)"
 
           gh pr merge "$pr_number" --auto --squash --delete-branch
