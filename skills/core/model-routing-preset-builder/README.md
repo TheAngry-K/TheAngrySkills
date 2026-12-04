@@ -1,6 +1,6 @@
 # Model Routing Policy Builder
 
-![Model Routing Policy Builder](assets/readme-banner.jpg)
+![Model Routing Policy Builder](assets/readme-banner-unnumbered.jpg)
 
 Customize native model routing policies.
 

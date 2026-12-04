@@ -1,6 +1,6 @@
 # Writing for Astra
 
-![Writing for Astra](assets/readme-banner.jpg)
+![Writing for Astra](assets/readme-banner-unnumbered.jpg)
 
 Write focused instructions for GPT-6 Astra.
 

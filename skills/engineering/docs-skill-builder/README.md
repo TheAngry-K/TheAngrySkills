@@ -1,6 +1,6 @@
 # docs-skill-builder
 
-![docs-skill-builder](assets/readme-banner.jpg)
+![docs-skill-builder](assets/readme-banner-unnumbered.jpg)
 
 Build local skills from upstream documentation.
 

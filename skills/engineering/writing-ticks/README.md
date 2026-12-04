@@ -1,6 +1,6 @@
 # Writing Ticks
 
-![Writing Ticks](assets/readme-banner.jpg)
+![Writing Ticks](assets/readme-banner-unnumbered.jpg)
 
 Spot AI-style prose habits and make concrete edits.
 

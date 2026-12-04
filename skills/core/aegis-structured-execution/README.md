@@ -1,6 +1,6 @@
 # Aegis Structured Execution
 
-![Aegis Structured Execution](assets/readme-banner.jpg)
+![Aegis Structured Execution](assets/readme-banner-unnumbered.jpg)
 
 Plan complex work in phases with clear proof.
 

@@ -1,6 +1,6 @@
 # OpenClaw Custom Build Validation
 
-![OpenClaw Custom Build Validation](assets/readme-banner.jpg)
+![OpenClaw Custom Build Validation](assets/readme-banner-unnumbered.jpg)
 
 Validate PR stacks with OCM and Crabbox.
 

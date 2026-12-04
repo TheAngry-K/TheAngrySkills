@@ -1,6 +1,6 @@
 # model-capability-router
 
-![model-capability-router](assets/readme-banner.jpg)
+![model-capability-router](assets/readme-banner-unnumbered.jpg)
 
 Pick an available model and thinking level.
 

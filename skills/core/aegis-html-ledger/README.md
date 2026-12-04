@@ -1,6 +1,6 @@
 # Aegis HTML Ledger
 
-![Aegis HTML Ledger](assets/readme-banner.jpg)
+![Aegis HTML Ledger](assets/readme-banner-unnumbered.jpg)
 
 Keep a local HTML ledger so work can resume.
 

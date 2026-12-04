@@ -1,6 +1,6 @@
 # Video Frame Review
 
-![Video Frame Review](assets/readme-banner.jpg)
+![Video Frame Review](assets/readme-banner-unnumbered.jpg)
 
 Review timestamped video frames and contact sheets.
 

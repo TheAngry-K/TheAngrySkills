@@ -1,6 +1,6 @@
 # Vanilla First
 
-![Vanilla First](assets/readme-banner.jpg)
+![Vanilla First](assets/readme-banner-unnumbered.jpg)
 
 Check what the tool already supports before customizing.
 

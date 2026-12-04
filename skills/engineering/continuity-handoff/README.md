@@ -1,6 +1,6 @@
 # Continuity Handoff
 
-![Continuity Handoff](assets/readme-banner.jpg)
+![Continuity Handoff](assets/readme-banner-unnumbered.jpg)
 
 Carry essential context into a fresh session.
 

@@ -1,6 +1,6 @@
 # karpathy-agentic-guidelines-q8
 
-![karpathy-agentic-guidelines-q8](assets/readme-banner.jpg)
+![karpathy-agentic-guidelines-q8](assets/readme-banner-unnumbered.jpg)
 
 Compact guidance for agentic coding with human review.
 

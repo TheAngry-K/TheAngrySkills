@@ -1,6 +1,6 @@
 # Aegis Communication Discipline
 
-![Aegis Communication Discipline](assets/readme-banner.jpg)
+![Aegis Communication Discipline](assets/readme-banner-unnumbered.jpg)
 
 Keep project updates concise and backed by evidence.
 
