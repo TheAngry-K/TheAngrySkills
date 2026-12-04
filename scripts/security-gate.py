@@ -14,7 +14,7 @@ REVIEW_VERDICTS = {"needs_human_review", "needs_llm_review"}
 SCANNED_VERDICTS = BLOCKING_VERDICTS | REVIEW_VERDICTS | {"safe_docs_only", "safe_to_install"}
 
 
-def scan(skills_root: Path) -> tuple[dict, list[str]]:
+def scan(skills_root: Path) -> tuple[dict, list[tuple[str, str]]]:
     directories = [skills_root]
     while directories:
         for path in directories.pop().iterdir():
@@ -65,8 +65,8 @@ def scan(skills_root: Path) -> tuple[dict, list[str]]:
         raise ValueError("inconsistent catalog report")
 
     owned_blocked = sorted(
-        str(relative) for relative, verdict in verdicts.items()
-        if verdict == "blocked_malicious" and not relative.parts[0].startswith(MIRROR_PREFIX)
+        (str(relative), verdict) for relative, verdict in verdicts.items()
+        if verdict in BLOCKING_VERDICTS and not relative.parts[0].startswith(MIRROR_PREFIX)
     )
     return report, owned_blocked
 
@@ -94,9 +94,9 @@ def main() -> int:
     if step_summary:
         with open(step_summary, "a", encoding="utf-8") as handle:
             handle.write("\n".join(lines) + "\n")
-    for skill in owned_blocked:
+    for skill, verdict in owned_blocked:
         print(
-            f"::error::{skill} is blocked_malicious. Run `scripts/theangry-skills.mjs security scan-root skills` "
+            f"::error::{skill} is {verdict}. Run `scripts/theangry-skills.mjs security scan-root skills` "
             "to see its findings, then remove the flagged instruction or script, or move the skill out of the owned catalog."
         )
     return 1 if owned_blocked else 0
