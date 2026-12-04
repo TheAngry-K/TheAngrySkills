@@ -45,7 +45,6 @@ class CursorMirrorTests(unittest.TestCase):
             "sources/cursor-plugins",
             "skills/mirrors-cursor",
             "skills/core/model-capability-router/assets/agents",
-            "reports/cursor-plugin-skills-state.json",
             ".claude-plugin/marketplace.json",
         ):
             source = REPO / relative
@@ -80,7 +79,7 @@ class CursorMirrorTests(unittest.TestCase):
 
     def test_refreshed_baseline_pins_every_adapter_and_keeps_holds(self):
         manifest = json.loads((REPO / "sources/cursor-plugins/manifest.json").read_text())
-        state = json.loads((REPO / "reports/cursor-plugin-skills-state.json").read_text())
+        state = json.loads((REPO / "sources/cursor-plugins/skills-state.json").read_text())
         pin = "8ecfb19f844b67a4bc7af7f66c366d57bc7b6d2b"
         self.assertEqual(manifest["upstream_commit"], pin)
         pstack_pin = "e1cc03121a0e71129a4fb730d7c5528a0a3e43c8"
@@ -194,7 +193,7 @@ class CursorMirrorTests(unittest.TestCase):
         for entry in excluded:
             self.assertFalse(entry["publish"])
             self.assertTrue((self.root / "sources/cursor-plugins/snapshot" / entry["path"]).is_file())
-        state = json.loads((self.root / "reports/cursor-plugin-skills-state.json").read_text())
+        state = json.loads((self.root / "sources/cursor-plugins/skills-state.json").read_text())
         self.assertEqual(state["candidate_not_published"], 0)
         self.assertEqual(state["operator_excluded_skills"], 6)
         preview = self.root / "native-preview"

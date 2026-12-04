@@ -29,7 +29,7 @@ before the existing `npx skills` install route can deploy it.
 ## Current supporting-file audit (6 October 2026)
 
 The current pin is pstack 0.15.15 at `df581122cde17e6e27686b5a448bde23e4ad4318`.
-Benny's three skills are admitted for explicit manual installation; five unrelated operator exclusions remain. The guide snapshot matches this pin, and native guide text and images travel with `cursor-poteto-help`. The historical counts and exclusions below describe earlier reviews, not the current catalog. See [supporting-file parity](../../reports/pstack-support-parity-20261006.md) and the generated manifest/state for current evidence. Nothing is installed or activated by this audit.
+Benny's three skills are admitted for explicit manual installation; five unrelated operator exclusions remain. The guide snapshot matches this pin, and native guide text and images travel with `cursor-poteto-help`. The historical counts and exclusions below describe earlier reviews, not the current catalog. See supporting-file parity and the generated manifest/state for current evidence. Nothing is installed or activated by this audit.
 
 ## Benny native distribution — 6 October 2026
 
@@ -37,11 +37,11 @@ The operator selected all three Benny workflows for native Codex adaptation, sup
 
 `cursor-setup-benny`, `cursor-triage-issue-reports` and `cursor-reproduce-and-fix-issues` are explicit-only packages. Setup bundles the complete, hash-pinned 12-file pack with native intent/configuration/templates and direct `instructions.md` operational files. This avoids nested skill auto-discovery; committed project workflows read those files directly. No installation or activation is performed. The Codex schedule API does not provide Slack message-event delivery: that capability must be established separately, without silently substituting polling.
 
-The native event boundary normalizes consistent `message_ts`/`ts` aliases and rejects conflicting timestamps and child events. Local fixture results are not live Slack, tracker compensation, worker-isolation or real-UI proof. See [Benny source review](../../reports/cursor-benny-native-20261006.md).
+The native event boundary normalizes consistent `message_ts`/`ts` aliases and rejects conflicting timestamps and child events. Local fixture results are not live Slack, tracker compensation, worker-isolation or real-UI proof. See Benny source review.
 
 ## Current source review — 6 October 2026
 
-The complete raw tree is pinned to `df581122cde17e6e27686b5a448bde23e4ad4318`, pstack0.15.15:903files,107physical skills and14agent sources. All107skills have native adapters:99are emitted and8existing operator exclusions stay dormant. The historical global/per-skill pins below retain provenance; refreshed pstack entries and the three additions carry the current per-skill pin. See [refresh evidence](../../reports/cursor-refresh-20261006.md).
+The complete raw tree is pinned to `df581122cde17e6e27686b5a448bde23e4ad4318`, pstack0.15.15:903files,107physical skills and14agent sources. All107skills have native adapters:99are emitted and8existing operator exclusions stay dormant. The historical global/per-skill pins below retain provenance; refreshed pstack entries and the three additions carry the current per-skill pin. See refresh evidence.
 
 `cursor-poteto-help` preserves the help/prompting map using native Codex roles, invocation and requested scheduling. `cursor-origin-api` and `cursor-port-github-app-to-origin` preserve current-spec lookup and planning-only behavior. No installation or runtime activation is implied.
 
@@ -70,7 +70,7 @@ After editing a held adapter, regenerate its review copy with `python3 scripts/c
 
 Source completeness, native adaptation, distribution, installation and runtime proof are different claims. Figma/Google/X/X Money connectors, Bugbot, authorized secrets input, Benny's Slack event trigger, voice devices/providers, and bot wake endpoints require actual host proof. Current source work performs no installs, credentials, connector operations, automated runs or external writes.
 
-The report is [Cursor full parity review](../../reports/cursor-full-parity-20261005.md).
+The report is Cursor full parity review.
 
 ## Earlier review history
 
@@ -83,7 +83,7 @@ This is a pinned, reviewable native Codex adaptation of the skills in `cursor/pl
 contains the 94 physical `SKILL.md` files, their 169 files of in-skill support,
 and the nearest physical license evidence. It also pins 27 plugin-level agent, hook, and rule dependencies in a hash-checked support ledger. Reviewed native adapters are bundled only into the published skills that use them; the old hook adapter and make-bot-ui adapter remain repository evidence and are not rendered. No adapter is registered as a hook. The raw support files are not registered or executed by the mirror. Nothing is installed globally. `manifest.json` is keyed by physical
 upstream path; it retains the three Benny automation sources for historical
-provenance, but Vítor excluded them from this mirror and its previews.
+provenance, but the maintainer excluded them from this mirror and its previews.
 
 `upstream_commit` is the default revision for entries without a `source_commit`.
 `pstack_upstream_commit` is the separate reviewed baseline for the pstack drift
@@ -117,7 +117,7 @@ workflows. This isolated successor branch adds bounded explicit-only
 `cursor-poteto-mode`, `cursor-recall`, and `cursor-setup-pstack` paths, bringing
 the catalog to 71 published mirrors. The `cursor-setup-pstack` adaptation also
 maps the reviewed pstack reasoning-budget labels to native model/effort choices
-in a fixture-only dry run. Vítor selected the remaining 12 active
+in a fixture-only dry run. The maintainer selected the remaining 12 active
 candidates for conversion and excluded eight sources from this mirror: the
 three Benny automations, four Grok Voice skills, and `cursor-make-bot-ui`.
 The excluded sources are neither published nor rendered in candidate previews;
@@ -126,9 +126,9 @@ not proof of full native execution.
 The cursor-team-kit PR review canvas is published for a read-only local artifact
 path with executable renderer proof. Six instruction-only candidates are
 `guide_only`: the four principles, technical writing, and Ralph help. The
-`how`/`why` role-flow [evidence](../../reports/pstack-how-why-real-20260914.md)
+`how`/`why` role-flow evidence
 supports bounded read-only publication while automatic skill selection remains
-unobserved. The `show-me-your-work` [audit](../../reports/cursor-show-work-review-20260914.md)
+unobserved. The `show-me-your-work` audit
 supports a bounded local decision writer and independent review with explicit
 redaction limits. Eight of the final nine candidates now publish bounded native adaptations:
 advisor, compatibility scanning, continual-learning proposals, static plugin
@@ -139,7 +139,7 @@ all seven upstream credential/MCP reference files from its rendered bundle.
 The current generated catalog has 86 published skills after the reviewed
 additions; operator exclusions are unchanged. Earlier Work-cloud proof limits
 remain as recorded in their owning overlays. The current eight-source exclusion and twelve-skill
-selection are recorded in the [scope decision](../../reports/cursor-scope-selection-20260914.md).
+selection are recorded in the scope decision.
 The verification pair is published only for the bounded explicit-only local
 CLI/UI paths. Production target parity, reusable host activation, action-time
 Reset cleanup, and changed-outcome PR publication remain separate gaps. The

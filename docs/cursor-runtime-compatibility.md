@@ -33,7 +33,7 @@ Restore the previous reviewed adapter input and generator revision, regenerate t
 
 ## Bounded live evidence, 2026-10-29
 
-[Proof receipt](../reports/cursor-runtime-proof-20261029.json) records T3/Codex portable Poteto execution in a tool-prepared worktree and read-only Comment Sicko persona delivery, with parent content/hash/runtime verification. Native Codex discovered107/107 enabled skills in an isolated home, and native named comment-sicko dispatch returned the same fixture recommendation. All14 native profile asset bytes remain unchanged. These are bounded operation proofs; other12 personas and other providers retain source/packaging proof only, not full workflow certification. No installed home was changed.
+Proof receipt records T3/Codex portable Poteto execution in a tool-prepared worktree and read-only Comment Sicko persona delivery, with parent content/hash/runtime verification. Native Codex discovered107/107 enabled skills in an isolated home, and native named comment-sicko dispatch returned the same fixture recommendation. All14 native profile asset bytes remain unchanged. These are bounded operation proofs; other12 personas and other providers retain source/packaging proof only, not full workflow certification. No installed home was changed.
 
 ## Review and refresh protection
 
@@ -43,20 +43,20 @@ Coverage now binds each source identity to the reviewed effective Codex body and
 
 ## Installed pilot and coding workflow
 
-The [follow-up proof](../reports/cursor-runtime-live-20261029/proof.json) records108 exact installed-package readbacks, fresh native discovery and bounded execution for the remaining12 portable personas. All14 personas now have bounded role evidence including the earlier Poteto and Comment Sicko probes. Their instruction delivery remains separate from native named-role registration. Existing explicit-only policy remains unchanged; automatic T3 catalog advertisement and picker UI were not established.
+The follow-up proof records108 exact installed-package readbacks, fresh native discovery and bounded execution for the remaining12 portable personas. All14 personas now have bounded role evidence including the earlier Poteto and Comment Sicko probes. Their instruction delivery remains separate from native named-role registration. Existing explicit-only policy remains unchanged; automatic T3 catalog advertisement and picker UI were not established.
 
-A full read-only Investigation playbook ran through How and parent runtime verification. The later Bug fix playbook used an explicitly disposable CLI fixture, not a product defect. The original CLI lost an explicit zero to a truthiness fallback. A named Poteto delegate fixed the one existing parser after the public-CLI regression was committed. The [failing](../reports/cursor-runtime-live-20261029/bugfix-red.log) and [passing](../reports/cursor-runtime-live-20261029/bugfix-green.log) outputs preserve the observed two-case result. This does not certify all23 playbooks, cross-provider workflows or PR event continuation.
+A full read-only Investigation playbook ran through How and parent runtime verification. The later Bug fix playbook used an explicitly disposable CLI fixture, not a product defect. The original CLI lost an explicit zero to a truthiness fallback. A named Poteto delegate fixed the one existing parser after the public-CLI regression was committed. The failing and passing outputs preserve the observed two-case result. This does not certify all23 playbooks, cross-provider workflows or PR event continuation.
 
 ## History-independent preservation checks
 
-The first published CI run exposed an undeclared Git-history dependency in two preservation tests. They now exercise real generation in a source-only fixture and compare the complete protected inputs before and after. Native profile bytes must also match current accepted provenance. No workflow, checkout depth or update policy changed. This avoids freezing future reviewed upstream inputs to a historical commit. The [regression failure](../reports/cursor-runtime-live-20261029/historyless-red.log) and [focused pass](../reports/cursor-runtime-live-20261029/historyless-green.log) record the correction.
+The first published CI run exposed an undeclared Git-history dependency in two preservation tests. They now exercise real generation in a source-only fixture and compare the complete protected inputs before and after. Native profile bytes must also match current accepted provenance. No workflow, checkout depth or update policy changed. This avoids freezing future reviewed upstream inputs to a historical commit. The regression failure and focused pass record the correction.
 
 After this correction, the local full suite passed 474 tests, with 2 skips and 13 subtests. The original 473-test logs describe the earlier implementation stage. GitHub CI must validate the updated PR head independently.
 
 ## Pstack source refresh, 2026-11-17
 
 The global raw baseline remains 8ecfb19; only the Pstack family advances to
-e1cc031. [The current-method receipt](../reports/upstream-updates/cursor-pstack.md)
+e1cc031. The current-method receipt
 records intent adoption and necessary native host translations across all 106
 changed paths. The rejected compatibility candidate is superseded: its 23 copied
 removed dependencies are gone. Current Architect, How, Why and Reflect flows

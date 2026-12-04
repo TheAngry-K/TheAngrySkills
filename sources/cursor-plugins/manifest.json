@@ -720,7 +720,7 @@
       "declared_for_distribution": true,
       "dependencies_or_limitations": "Nenhuma dependência de apoio específica demonstrada; validar trigger, referências e conclusão.",
       "excluded_from_mirror": true,
-      "exclusion_reason": "Vítor explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
+      "exclusion_reason": "The maintainer explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
       "family": "grok-voice",
       "files": {
         "SKILL.md": "72920f9582169131b64c2c947020ee379466962c4143b0ed20533bec4f7aa75b"
@@ -745,7 +745,7 @@
       "declared_for_distribution": true,
       "dependencies_or_limitations": "Nenhuma dependência de apoio específica demonstrada; validar trigger, referências e conclusão.",
       "excluded_from_mirror": true,
-      "exclusion_reason": "Vítor explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
+      "exclusion_reason": "The maintainer explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
       "family": "grok-voice",
       "files": {
         "SKILL.md": "5b11114611f0950e9973b0e87a2c7562bec72ded8d46ef664249f143dd00b280"
@@ -770,7 +770,7 @@
       "declared_for_distribution": true,
       "dependencies_or_limitations": "Nenhuma dependência de apoio específica demonstrada; validar trigger, referências e conclusão.",
       "excluded_from_mirror": true,
-      "exclusion_reason": "Vítor explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
+      "exclusion_reason": "The maintainer explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
       "family": "grok-voice",
       "files": {
         "SKILL.md": "699b0bf878d06a1205a5d0971152ef55a38454145f88e04d419c89de608bce9d"
@@ -795,7 +795,7 @@
       "declared_for_distribution": true,
       "dependencies_or_limitations": "Nenhuma dependência de apoio específica demonstrada; validar trigger, referências e conclusão.",
       "excluded_from_mirror": true,
-      "exclusion_reason": "Vítor explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
+      "exclusion_reason": "The maintainer explicitly excluded this Grok Voice source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
       "family": "grok-voice",
       "files": {
         "SKILL.md": "0bd730539335ceff9c10570c12c2b98518b2c5dc30be401a93b3e782de751f2c"
@@ -999,7 +999,7 @@
       "upstream_purpose": "Reproduce triaged Slack bugs through a configured app-control adapter, verify existing fixes, and open a bounded draft pull request only after before-and-after proof. Use only from the configured Benny repro automation.",
       "upstream_skill": "reproduce-and-fix-issues",
       "validation_requirement": "frontmatter e referências relativas; fixture de trigger; teste de comportamento no host Codex; integridade/execução controlada dos ficheiros de apoio",
-      "historical_exclusion_reason": "Vítor explicitly excluded this Benny automation source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
+      "historical_exclusion_reason": "The maintainer explicitly excluded this Benny automation source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
       "source_commit": "e1cc03121a0e71129a4fb730d7c5528a0a3e43c8"
     },
     {
@@ -1023,7 +1023,7 @@
       "upstream_purpose": "Configure Benny and prepare its triage and repro automations. Use when installing Benny or changing its Slack, tracker, repository, routing, control, model, or budget settings.",
       "upstream_skill": "setup-benny",
       "validation_requirement": "frontmatter e referências relativas; fixture de trigger; teste de comportamento no host Codex; revisão de segurança dos findings desta skill antes de disponibilizar",
-      "historical_exclusion_reason": "Vítor explicitly excluded this Benny automation source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
+      "historical_exclusion_reason": "The maintainer explicitly excluded this Benny automation source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
       "source_commit": "e1cc03121a0e71129a4fb730d7c5528a0a3e43c8"
     },
     {
@@ -1048,7 +1048,7 @@
       "upstream_purpose": "Triage Slack issue reports with one thread-only verdict, evidence review, cause-aware routing, tracker dedupe, and fail-closed ticket creation. Use only from the configured Benny triage automation.",
       "upstream_skill": "triage-issue-reports",
       "validation_requirement": "frontmatter e referências relativas; fixture de trigger; teste de comportamento no host Codex; integridade/execução controlada dos ficheiros de apoio",
-      "historical_exclusion_reason": "Vítor explicitly excluded this Benny automation source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
+      "historical_exclusion_reason": "The maintainer explicitly excluded this Benny automation source from the Codex mirror on 2026-09-14; retain pinned upstream provenance only and never render or publish it during refresh.",
       "source_commit": "e1cc03121a0e71129a4fb730d7c5528a0a3e43c8"
     },
     {
@@ -1430,7 +1430,7 @@
       "declared_for_distribution": true,
       "dependencies_or_limitations": "Nenhuma dependência de apoio específica demonstrada; validar trigger, referências e conclusão.",
       "excluded_from_mirror": true,
-      "exclusion_reason": "Vítor explicitly excluded cursor-make-bot-ui from the Codex mirror on 2026-09-14; retain the pinned upstream source only for provenance and do not render it as a candidate or publish it during refresh.",
+      "exclusion_reason": "The maintainer explicitly excluded cursor-make-bot-ui from the Codex mirror on 2026-09-14; retain the pinned upstream source only for provenance and do not render it as a candidate or publish it during refresh.",
       "family": "pstack",
       "files": {
         "SKILL.md": "ad19d0bc6764287ec08c2521701974e7dac941f72e4d0fe81a24f4614494586f"

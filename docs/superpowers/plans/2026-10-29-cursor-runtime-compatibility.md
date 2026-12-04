@@ -8,7 +8,7 @@
 
 **Tech Stack:** Existing Python standard-library generator/validators; JSON provenance and compatibility ledgers; Markdown skills; pytest 9.1.1 and current repository checks. No new runtime dependency or daemon.
 
-**Spec:** `docs/superpowers/specs/2026-10-29-cursor-runtime-compatibility-design.md` (approved by Vítor on 2026-10-29).
+**Spec:** `docs/superpowers/specs/2026-10-29-cursor-runtime-compatibility-design.md` (approved by the maintainer on 2026-10-29).
 
 ## Global Constraints
 
@@ -38,7 +38,7 @@
 - `scripts/check-cursor-adaptations.py`: validate runtime ledger coverage and packaged runtime file integrity without changing its existing successful return contract.
 - `sources/cursor-plugins/overlays/*.json`: only reviewed per-skill runtime declarations, where applicable; original Codex overlay fields remain intact.
 - `skills/mirrors-cursor/**/references/runtime/`: generated adapter/persona/retained-Codex material; never authored by hand.
-- `reports/cursor-plugin-skills-state.json`: existing generated state, extended compatibly only where needed; all generated changes explained.
+- `sources/cursor-plugins/skills-state.json`: existing generated state, extended compatibly only where needed; all generated changes explained.
 - `tests/test_cursor_runtime_contracts.py`, `tests/test_cursor_runtime_packaging.py`, `tests/test_cursor_runtime_automation.py`: new operation, packaging and automation regression tests.
 - `tests/test_cursor_plugin_mirror.py`: include the new renderer dependency in copied test repositories, retaining every existing assertion.
 - `skills/core/model-capability-router/references/t3-runtime.md`: reviewed T3 transport mapping, conditional on T3; existing Codex profiles remain unchanged.
@@ -140,4 +140,4 @@ The outcome is complete only when the supported T3 operations have their require
 
 ## Execution method
 
-Native execution approved by Vítor, including profile adaptation. Native execution was recommended: generator, overlays and admission tests share tightly coupled interfaces, and one owner can preserve them with less context duplication. One fresh independent whole-branch review follows implementation. Subagent-driven execution remains available if selected: one implementer and one fresh review gate per task, plus a whole-branch review.
+Native execution approved by the maintainer, including profile adaptation. Native execution was recommended: generator, overlays and admission tests share tightly coupled interfaces, and one owner can preserve them with less context duplication. One fresh independent whole-branch review follows implementation. Subagent-driven execution remains available if selected: one implementer and one fresh review gate per task, plus a whole-branch review.

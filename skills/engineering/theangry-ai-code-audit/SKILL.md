@@ -11,7 +11,7 @@ This skill does not replace `review`, `review-and-ship`, `proof-orchestrator`, o
 
 ## Use When
 
-Use when Vitor asks to:
+Use when the user asks to:
 
 - review AI-generated code;
 - check for slop;

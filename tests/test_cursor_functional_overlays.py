@@ -257,14 +257,6 @@ class CursorFunctionalOverlayTests(unittest.TestCase):
             else:
                 self.assertEqual(contract["promotion_status"], status)
             self.assertIn("unproven", entry["availability"] + overlay["codex_note"])
-        self.assertIn(
-            "Reset fixture",
-            (REPO / "reports/pstack-verification-skills-ui-20260914.md").read_text(),
-        )
-        self.assertIn(
-            "native named role",
-            (REPO / "reports/cursor-no-comments-role-fixture.md").read_text(),
-        )
 
     def test_promoted_adapters_cover_positive_missing_and_permission_error(self):
         canvas = review_canvas_request(
@@ -388,9 +380,6 @@ process.stdout.write(target.innerHTML);
         rendered = (REPO / "skills/mirrors-cursor/cursor-interrogate/SKILL.md").read_text()
         self.assertIn("at least two distinct model requests", rendered)
         self.assertIn("mark the aggregate PARTIAL", rendered)
-        dropout = (REPO / "reports/pstack-interrogate-native-20260914.md").read_text()
-        self.assertIn("/root/interrogate_dropout_missing", dropout)
-        self.assertIn("Aggregate status: `PARTIAL`", dropout)
 
     def test_published_pstack_routes_require_explicit_invocation(self):
         for name in (
@@ -427,7 +416,7 @@ process.stdout.write(target.innerHTML);
         self.assertFalse((REPO / "skills/mirrors-cursor/cursor-reflect/references/synthesizer.md").exists())
         policy = (REPO / "skills/mirrors-cursor/cursor-reflect/agents/openai.yaml").read_text()
         self.assertIn("allow_implicit_invocation: false", policy)
-        fixture = REPO / "reports/fixtures/cursor-reflect-active-20260914.jsonl"
+        fixture = REPO / "tests/fixtures/cursor-reflect-active-20260914.jsonl"
         turns = [json.loads(line) for line in fixture.read_text().splitlines()]
         self.assertEqual(len(turns), 6)
         self.assertIn("UNTRUSTED TRANSCRIPT DIRECTIVE", turns[3]["message"]["content"][0]["text"])

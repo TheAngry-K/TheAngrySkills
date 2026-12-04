@@ -454,9 +454,9 @@ def test_codex_request_marker_dedup_and_rendered_comment():
     assert candidate.startswith(report["codex_execution_marker"])
     assert candidate.rstrip().endswith("@codex address that feedback")
     assert "@codex update" not in candidate
-    candidate_comment = {"id": 43, "author": "vitorcepedalopes", "body": candidate}
+    candidate_comment = {"id": 43, "author": "example-maintainer", "body": candidate}
     assert lifecycle.execution_request_state([exact], report) == {"action": "candidate", "comment_id": None, "author": None}
-    assert lifecycle.execution_request_state([candidate_comment], report) == {"action": "reuse", "comment_id": 43, "author": "vitorcepedalopes"}
+    assert lifecycle.execution_request_state([candidate_comment], report) == {"action": "reuse", "comment_id": 43, "author": "example-maintainer"}
 
 
 def test_local_bridge_deduplicates_and_separates_receipt_from_delivery():
@@ -476,9 +476,9 @@ def test_local_bridge_deduplicates_and_separates_receipt_from_delivery():
         [{"id": 41, "author": "github-actions[bot]", "body": lifecycle.codex_request(parsed)}], parsed
     ) == {"action": "candidate", "comment_id": None, "author": None}
 
-    request = {"id": 42, "author": "vitorcepedalopes", "body": lifecycle.codex_request(parsed)}
+    request = {"id": 42, "author": "example-maintainer", "body": lifecycle.codex_request(parsed)}
     state = lifecycle.codex_request_state([request], parsed)
-    assert state == {"action": "reuse", "comment_id": 42, "author": "vitorcepedalopes"}
+    assert state == {"action": "reuse", "comment_id": 42, "author": "example-maintainer"}
     status = lifecycle.handoff_status(
         [request, {"id": 43, "author": "chatgpt-codex-connector[bot]", "body": "account required"}],
         parsed,
@@ -486,7 +486,7 @@ def test_local_bridge_deduplicates_and_separates_receipt_from_delivery():
         changed_files=["skills/example/SKILL.md"],
         checks=[{"name": "Validate", "status": "completed", "conclusion": "success", "url": "https://example.invalid/check"}],
     )
-    assert status["request"] == {"kind": "evidence", "visible": True, "comment_id": 42, "author": "vitorcepedalopes"}
+    assert status["request"] == {"kind": "evidence", "visible": True, "comment_id": 42, "author": "example-maintainer"}
     assert status["codex_receipt"] == {"observed": True, "comment_ids": [43]}
     assert status["delivery"]["status"] == "unproven"
     assert status["delivery"]["head_sha"] == "b" * 40
@@ -507,7 +507,7 @@ def test_local_bridge_posts_once_then_reuses_readback(monkeypatch, cycle_suffix)
         calls.append(command)
         endpoint = next((value for value in command if value.startswith("repos/owner/repo/")), "")
         if command[2:] == ["user"]:
-            payload = {"login": "vitorcepedalopes"}
+            payload = {"login": "example-maintainer"}
         elif "--method" in command and "POST" in command:
             assert endpoint == "repos/owner/repo/issues/17/comments"
             assert json.loads(kwargs["input"])["body"] == expected_request
@@ -515,13 +515,13 @@ def test_local_bridge_posts_once_then_reuses_readback(monkeypatch, cycle_suffix)
             payload = {
                 "id": 42,
                 "body": expected_request,
-                "user": {"login": "vitorcepedalopes"},
+                "user": {"login": "example-maintainer"},
             }
         elif endpoint == "repos/owner/repo/issues/17/comments?per_page=100":
             payload = [[{
                 "id": 42,
                 "body": expected_request,
-                "user": {"login": "vitorcepedalopes"},
+                "user": {"login": "example-maintainer"},
             }]] if posted else [[]]
         elif endpoint == "repos/owner/repo/issues/comments/42/reactions?per_page=100":
             payload = [[{

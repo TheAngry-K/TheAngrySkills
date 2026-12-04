@@ -1,10 +1,10 @@
 # Add runtime support without replacing the Cursor adaptation
 
-Status: approved by Vítor on 2026-10-29; implementation plan and execution-method selection follow.
+Status: approved by the maintainer on 2026-10-29; implementation plan and execution-method selection follow.
 
 ## Intent
 
-Vítor selected improving TheAngrySkills' existing Cursor adaptations rather than replacing them with a third-party T3 port. Each addition must compound the existing work: preserve native Codex behavior, names, source provenance, proof requirements and automation, while adding a verified T3 execution path. Hermes and OpenClaw are subsequent runtime adapters, not implementations or compatibility claims in this change.
+The maintainer selected improving TheAngrySkills' existing Cursor adaptations rather than replacing them with a third-party T3 port. Each addition must compound the existing work: preserve native Codex behavior, names, source provenance, proof requirements and automation, while adding a verified T3 execution path. Hermes and OpenClaw are subsequent runtime adapters, not implementations or compatibility claims in this change.
 
 The target is a maintainable, reusable pstack adaptation. Being the de facto adaptation is an ambition, not an acceptance test or a claim of universal support.
 
