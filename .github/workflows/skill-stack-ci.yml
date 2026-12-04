@@ -87,23 +87,8 @@ jobs:
       - name: Validate shared skill catalog
         run: scripts/theangry-skills.mjs check --root skills --profile shared
 
-      - name: Report skill safety signals
-        run: |
-          scripts/theangry-skills.mjs security scan-root skills --json > /tmp/theangryskills-security-scan.json || true
-          node <<'NODE'
-          const fs = require("node:fs");
-          const report = JSON.parse(fs.readFileSync("/tmp/theangryskills-security-scan.json", "utf8"));
-          const summary = report.summary || {};
-          const blocking = Number(summary.blocking_skill_count || 0);
-          const review = Number(summary.review_skill_count || 0);
-          console.log(`security_verdict=${report.verdict}`);
-          console.log(`blocking_skill_count=${blocking}`);
-          console.log(`review_skill_count=${review}`);
-          fs.appendFileSync(
-            process.env.GITHUB_STEP_SUMMARY,
-            `## Skill safety signals\n\n- Verdict: ${report.verdict}\n- Blocking signals: ${blocking}\n- Review signals: ${review}\n\nThese signals are informational for one-to-one upstream mirrors and do not block deterministic mirror synchronization.\n`
-          );
-          NODE
+      - name: Gate owned skills on safety signals
+        run: python scripts/security-gate.py skills
 
   attest-dispatched-target:
     name: Record trusted-main CI result on dispatched target
